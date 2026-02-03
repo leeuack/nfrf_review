@@ -1,0 +1,71 @@
+,Access,Game Systems ,,,,,,Complexity,,,Point of View,Narrative ,Graphical Style
+Game Name,Serious?,Game Engine,Platform,Multiplayer Type,Multiplayer functionality,Moddability,Educ. Game Type,Mechanical Complexity,Educational Complexity,Narrative Complexity,Scale,Temporal Setting,Graphical Style
+Among Us,0,1,"0, 1, 2, 3, 4",3,5,1,0,2,1,1,1,3,1
+ARK: Survival Evolved,0,2,"0, 1, 2, 3",3,5,2,0,3,1,3,1,7,4
+Balatro,0,8,"0, 1, 2, 3, 4",0,0,1,0,3,1,1,3,1,"0, 2, 3"
+Bio-Attacker,1,1,5,0,0,0,1,2,3,2,1,3,"1, 2"
+Bio-Security,1,1,5,0,0,0,1,2,3,2,1,4,"1, 2"
+Block'hood,0,1,0,0,0,0,0,0,0,0,2,0,1
+Choose Our Future,1,0,5,0,0,0,6,1,3,2,1,6,2
+Cities: Skylines,0,1,"0, 1, 2, 3",0,0,2,3,3,2,2,2,4,"2, 4"
+Cities: Skylines Board Game,0,11,6,1,4,2,3,3,2,2,2,4,"2, 4"
+Climate Call Game,1,11,6,1,4,2,3,0,3,0,2,6,"0, 2"
+Climate Crisis,0,11,6,1,4,2,5,0,3,0,0,0,2
+CO2: Second Chance,0,11,6,3,4,2,6,3,3,2,0,0,
+COVID-19 Simulation,1,1,5,0,0,0,1,0,3,0,2,4,2
+C-ROADS / World Climate Simulation,1,11,6,1,4,2,6,0,3,0,2,6,2
+Crunch Time 2.0,1,0,5,2,2,0,1,1,3,0,3,4,2
+CubeSat Builder,1,0,5,0,0,0,2,0,2,0,1,4,1
+Disco Elysium,0,1,"0, 1, 2, 3",0,0,1,0,1,2,3,1,8,"0, 2, 4"
+Donut County,0,1,"0, 1, 2, 3, 4",0,0,1,0,0,1,0,1,4,1
+DSN Uplink-Downlink,1,1,5,0,0,0,2,0,3,0,3,4,2
+Dwarf Fortress,0,13,"0, 1, 3",0,0,2,0,3,1,3,2,2,"2, 3"
+Eco,0,1,0,1,5,2,3,3,3,3,1,6,"1, 4"
+Endangered,0,11,6,1,4,2,0,0,3,0,0,0,1
+Endling,0,2,"0, 1, 2, 3, 4",0,0,1,0,0,1,3,1,0,1
+Energy Choices & Climate Change,1,0,5,0,0,0,1,0,3,0,2,4,2
+EN-Roads,1,0,5,0,0,0,6,0,3,0,2,6,2
+Explore Mars,1,1,5,0,0,0,2,0,3,0,1,6,1
+FACEMINER,0,0,0,0,0,0,1,2,2,3,1,8,"2, 3"
+Factorio,0,3,"0, 3",1,1,2,3,3,2,2,1,3,"3, 4"
+Flood Sim,1,1,5,0,0,0,1,1,2,2,1,4,2
+Food Chain Magnate,0,11,6,2,4,2,3,2,2,1,2,8,2
+Frostpunk,0,7,"0, 1, 2",0,0,1,3,3,1,3,2,7,"2, 4"
+Garry's Mod,0,14,0,3,1,2,0,3,1,1,3,5,4
+Green City,0,0,0,0,0,0,3,2,2,1,2,4,1
+Greenhouse Gas Game,1,11,6,2,4,2,6,0,3,1,3,1,2
+Groundwater,1,11,6,3,4,2,1,1,3,2,1,4,2
+HIVE,0,11,6,2,4,2,0,3,1,1,3,1,0
+Illuminate,1,1,5,0,0,0,6,1,3,3,2,6,2
+Kerbal Space Program,0,1,"0, 1, 2",0,0,2,1,3,3,1,1,4,4
+Kingdom Two Crowns,0,1,"0, 1, 2, 3, 4",1,3,1,0,0,1,0,1,0,3
+Klim:S21,1,0,5,0,0,0,3,2,3,2,2,6,2
+Minecraft (Bedrock Edition),0,3,"0, 1, 2, 3, 4",3,1,2,0,3,2,3,1,1,"1, 3"
+Minecraft (Java Edition),0,3,0,3,1,2,0,3,2,3,1,1,"1, 3"
+Mini Metro,0,1,"0, 2, 3, 4",0,0,1,3,2,1,1,2,4,"0, 1"
+Mini Motorways,0,1,"0, 3, 4",0,0,1,3,2,1,1,2,4,"0, 1"
+My Coastal Futures,1,0,5,0,0,0,1,0,3,0,1,3,"1, 2"
+Oxygen Not Included,0,1,0,0,0,2,3,3,1,2,2,3,1
+Plague Inc.,0,1,"0, 1, 2, 3, 4",3,5,2,4,2,3,2,2,4,"2, 4"
+Race Against Rot,1,1,5,0,0,0,1,0,3,0,2,4,1
+RealLives,1,0,4,0,0,0,0,2,3,3,2,4,"2, 4"
+Reigns,0,1,"0, 3, 4",0,0,0,0,2,1,2,3,2,"2, 3"
+Relay,1,0,5,0,0,0,2,0,3,0,3,6,2
+Roots of Tomorrow,0,5,"0, 4",0,0,1,1,3,2,2,2,4,"1, 2"
+Satisfactory,0,2,0,1,1,2,3,3,2,2,1,3,4
+Scrap Mechanic,0,10,0,3,3,2,0,2,2,2,1,7,1
+Shenzhen I/O,0,3,0,0,0,1,1,3,3,2,3,1,2
+Sim City 2013,0,4,0,0,0,2,3,3,2,2,2,4,"2, 4"
+Sims 4,0,4,"0, 1, 2",0,0,2,0,3,1,3,2,4,"1, 2, 4"
+Spirit Island,0,11,6,1,4,2,0,2,2,2,1,0,1
+Stardew Valley,0,9,"0, 1, 2, 3, 4",1,3,1,1,2,2,3,1,4,"1, 3"
+Terra Nil,0,1,"0, 3, 4",0,0,1,3,3,2,2,2,7,1
+Terraforming Earth,0,8,0,1,6,0,0,2,1,2,1,7,"1, 2"
+Terraria,0,15,"0, 1, 2, 3, 4",3,3,2,0,3,1,2,1,2,"1, 3"
+The Climate Game,1,0,5,0,0,0,6,1,3,3,2,6,"1, 2"
+The Climate Trail,1,0,"0, 4",0,0,0,1,1,3,3,1,7,2
+The Final Earth 2,0,"6, 12","0, 4, 5",0,0,1,3,2,1,2,2,3,"1, 3"
+This War of Mine,0,"2, 7","0, 2, 4",0,0,2,1,2,2,3,1,8,4
+Ultimate Chicken Horse,0,1,"0, 1, 2, 3",2,3,1,0,2,1,1,1,4,1
+Urban Climate Architect,1,0,5,0,0,0,6,2,3,2,2,4,2
+Valheim,0,1,"0, 1",1,5,2,0,3,1,2,2,2,4

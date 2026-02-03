@@ -1,0 +1,10 @@
+﻿Variable,Non-Serious_Mean,Non-Serious_Std,Non-Serious_N,Serious_Mean,Serious_Std,Serious_N,Diff
+Multiplayer Type,0.978,1.177,45,0.375,0.824,24,-0.603
+Multiplayer functionality,1.756,2.047,45,0.75,1.539,24,-1.006
+Moddability,1.444,0.693,45,0.333,0.761,24,-1.111
+Educ. Game Type,1.4,1.657,45,2.75,2.231,24,1.35
+Mechanical Complexity,2.222,1.02,45,0.708,0.806,24,-1.514
+Educational Complexity,1.667,0.769,45,2.917,0.282,24,1.25
+Narrative Complexity,1.822,0.96,45,1.125,1.227,24,-0.697
+Scale,1.533,0.786,45,1.792,0.721,24,0.258
+Temporal Setting,3.511,2.528,45,4.667,1.404,24,1.156
