@@ -1,0 +1,10 @@
+﻿Variable,Observed_Diff,CI_Lower,CI_Upper,CI_Width,Significant
+Multiplayer Type,-0.6028,-1.0556,-0.1249,0.9306,True
+Multiplayer functionality,-1.0056,-1.8444,-0.1331,1.7114,True
+Moddability,-1.1111,-1.45,-0.7278,0.7222,True
+Educ. Game Type,1.35,0.3694,2.3528,1.9833,True
+Mechanical Complexity,-1.5139,-1.9333,-1.0694,0.864,True
+Educational Complexity,1.25,1.0056,1.4889,0.4833,True
+Narrative Complexity,-0.6972,-1.2334,-0.1333,1.1001,True
+Scale,0.2583,-0.1083,0.6222,0.7306,False
+Temporal Setting,1.1556,0.2666,2.05,1.7834,True

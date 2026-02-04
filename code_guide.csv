@@ -1,0 +1,158 @@
+﻿Field,Category,Integer
+Serious?,,
+Serious?,No,0
+Serious?,Yes,1
+,,
+Game Engine,,
+Game Engine,?,0
+Game Engine,Unity,1
+Game Engine,Unreal Engine,2
+Game Engine,[Custom],3
+Game Engine,[Proprietary],4
+Game Engine,Godot,5
+Game Engine,Haxe,6
+Game Engine,Liquid Engine,7
+Game Engine,Löve,8
+Game Engine,MonoGame,9
+Game Engine,OGRE,10
+Game Engine,Physical,11
+Game Engine,PixiJS,12
+Game Engine,SDL,13
+Game Engine,Source,14
+Game Engine,XNA Game Studio,15
+,,
+Platform,,
+Platform,PC,0
+Platform,Xbox,1
+Platform,PS,2
+Platform,Switch,3
+Platform,Mobile,4
+Platform,Web,5
+Platform,Physical,6
+,,
+Multiplayer Type,,
+Multiplayer Type,Singleplayer,0
+Multiplayer Type,Co-op,1
+Multiplayer Type,Competitive,2
+Multiplayer Type,Mixed,3
+,,
+Multiplayer functionality,,
+Multiplayer functionality,N/A / Blank,0
+Multiplayer functionality,"P2P & Server, Online & local",1
+Multiplayer functionality,Peer2peer online,2
+Multiplayer functionality,Peer2peer online & local,3
+Multiplayer functionality,Physical,4
+Multiplayer functionality,Server-based online,5
+Multiplayer functionality,Split-screen Local,6
+,,
+Moddability,,
+Moddability,Low,0
+Moddability,Medium,1
+Moddability,High,2
+,,
+,,
+Educ. Game Type,,
+Educ. Game Type,N/A / Blank,0
+Educ. Game Type,Action Sim,1
+Educ. Game Type,Educational,2
+Educ. Game Type,Multilayer Strategy,3
+Educ. Game Type,Policy SIm,5
+Educ. Game Type,Speculative Policy Sim,6
+,,
+Mechanical Complexity,,
+Mechanical Complexity,N/A / Blank,0
+Mechanical Complexity,Low,1
+Mechanical Complexity,Medium,2
+Mechanical Complexity,High,3
+,,
+Educational Complexity,,
+Educational Complexity,N/A / Blank,0
+Educational Complexity,Low,1
+Educational Complexity,Medium,2
+Educational Complexity,High,3
+,,
+Narrative Complexity,,
+Narrative Complexity,N/A / Blank,0
+Narrative Complexity,Low,1
+Narrative Complexity,Medium,2
+Narrative Complexity,High,3
+,,
+Scale,,
+Scale,N/A / Blank,0
+Scale,Bottom-up,1
+Scale,Top-down,2
+Scale,Ambiguous,3
+,,
+Temporal Setting,,
+Temporal Setting,N/A / Blank,0
+Temporal Setting,Ambiguous,1
+Temporal Setting,Fantasy,2
+Temporal Setting,Futuristic,3
+Temporal Setting,Modern-day,4
+Temporal Setting,Narrative is completely up to the player; this is a PURE sandbox game.,5
+Temporal Setting,Near-future,6
+Temporal Setting,Post-apocalyptic Future,7
+Temporal Setting,Recent past,8
+,,
+,,
+Graphical Style,,
+Graphical Style,Abstract,0
+Graphical Style,Cartoon,1
+Graphical Style,Interface,2
+Graphical Style,Pixel,3
+Graphical Style,Realistic,4
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,

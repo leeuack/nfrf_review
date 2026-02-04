@@ -1,0 +1,10 @@
+﻿Variable,Coefficient,Odds_Ratio,Abs_Coef
+Educational Complexity,1.468,4.3407,1.468
+Mechanical Complexity,-1.0814,0.3391,1.0814
+Moddability,-1.0195,0.3608,1.0195
+Temporal Setting,0.3263,1.3858,0.3263
+Scale,0.3133,1.3679,0.3133
+Educ. Game Type,0.2525,1.2872,0.2525
+Multiplayer functionality,-0.2443,0.7833,0.2443
+Multiplayer Type,0.177,1.1937,0.177
+Narrative Complexity,-0.0905,0.9135,0.0905

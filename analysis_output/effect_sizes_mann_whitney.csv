@@ -1,0 +1,10 @@
+﻿Variable,Cohens_d,d_Interpretation,Mann_Whitney_U,p_value,Rank_Biserial_r,Significant_0.05,Significant_0.01
+Moddability,-1.5732,LARGE,180.0,0.0,0.6667,True,True
+Mechanical Complexity,-1.612,LARGE,154.0,0.0,0.7148,True,True
+Educational Complexity,1.9626,LARGE,972.0,0.0,-0.8,True,True
+Educ. Game Type,0.7321,medium,754.5,0.0053,-0.3972,True,True
+Multiplayer Type,-0.5713,medium,373.5,0.0179,0.3083,True,False
+Narrative Complexity,-0.6686,medium,364.0,0.0212,0.3259,True,False
+Multiplayer functionality,-0.5399,medium,378.0,0.0217,0.3,True,False
+Temporal Setting,0.53,medium,707.0,0.0315,-0.3093,True,False
+Scale,0.3428,small,633.5,0.2056,-0.1731,False,False

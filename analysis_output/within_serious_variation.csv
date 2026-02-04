@@ -1,0 +1,10 @@
+﻿Variable,Mean,SD,CV,Min,Max,Range
+Moddability,0.333,0.761,2.284,0.0,2.0,2.0
+Multiplayer Type,0.375,0.824,2.198,0.0,3.0,3.0
+Multiplayer functionality,0.75,1.539,2.052,0.0,4.0,4.0
+Mechanical Complexity,0.708,0.806,1.139,0.0,2.0,2.0
+Narrative Complexity,1.125,1.227,1.091,0.0,3.0,3.0
+Educ. Game Type,2.75,2.231,0.811,0.0,6.0,6.0
+Scale,1.792,0.721,0.402,1.0,3.0,2.0
+Temporal Setting,4.667,1.404,0.301,1.0,7.0,6.0
+Educational Complexity,2.917,0.282,0.097,2.0,3.0,1.0
