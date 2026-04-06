@@ -1,0 +1,152 @@
+================================================================================
+HOW TO CREATE A SUPPLEMENTARY MATERIAL DOCUMENT IN OVERLEAF
+================================================================================
+
+Below is a step-by-step guide you can hand to a chatbot (or follow manually)
+to create a polished supplementary PDF from the data in this repository.
+
+================================================================================
+PROMPT FOR A CHATBOT (copy-paste ready)
+================================================================================
+
+---BEGIN PROMPT---
+
+I need you to help me create a Supplementary Material document in Overleaf for
+an academic paper.  The paper is titled "Rethinking Serious Games for Urban
+Systems: A Systematic Review Toward Iterative Citizen-Centered Gamification of
+Water and Transportation".  Here is what I need:
+
+1. CREATE A NEW FILE called `supplementary.tex` in my Overleaf project
+   (same project as the main paper).
+
+2. USE THIS STRUCTURE:
+
+   \documentclass[11pt]{article}
+   \usepackage[margin=1in]{geometry}
+   \usepackage{booktabs, longtable, graphicx, hyperref, float, caption}
+   \usepackage[table]{xcolor}
+
+   \title{Supplementary Material\\
+          \large Rethinking Serious Games for Urban Systems}
+   \author{Chen, Keller, Kiany, Naranbaatar, Rasti, Rhee, de Salvatierra}
+   \date{}
+
+   \begin{document}
+   \maketitle
+   \tableofcontents
+   \newpage
+
+   %% ── Section A: Full Coded Dataset ──────────────────────
+   \section{Full Coded Dataset}
+
+   Include the complete 69-game coded dataset as a landscape longtable.
+   Columns: Game Name, Serious?, Mechanical Complexity, Educational
+   Complexity, Narrative Complexity, Moddability, Multiplayer Type,
+   Multiplayer Functionality, Scale, Platform, Graphical Style,
+   Overall Accessibility.
+
+   Use alternating row colours (\rowcolor) for readability.
+   Data source: "Precedent Game Review V5_coded.xlsx", sheet "Coded V5".
+
+   %% ── Section B: Code Guide ─────────────────────────────
+   \section{Feature Encoding Guide}
+
+   For each coded variable, list:
+     - Variable name
+     - Scale type (binary / ordinal / categorical)
+     - Code → label mapping
+       e.g. Mechanical Complexity: 0 = N/A, 1 = Low, 2 = Medium, 3 = High
+     - Brief definition of what the variable captures
+
+   Data source: use the code dictionaries from generate_paper_figures.py
+   or the "Code Guide" sheet if present in the Excel.
+
+   %% ── Section C: All 16 Figures (full-page) ─────────────
+   \section{Figures}
+
+   For each of the 16 figures, include:
+     \begin{figure}[H]
+       \centering
+       \includegraphics[width=\textwidth]{imgs/01_summary_statistics.png}
+       \caption{Figure 1 — Summary statistics comparing serious vs
+                non-serious games across five measurable dimensions
+                (mean ± SD).}
+     \end{figure}
+
+   Repeat for all 16 figures with their correct captions
+   (see the paper text for the exact caption wording for each figure).
+
+   Figure file mapping:
+     Figure 1  → imgs/01_summary_statistics.png
+     Figure 2  → imgs/02_complexity_comparison.png
+     Figure 3  → imgs/03_accessibility_analysis.png
+     Figure 4  → imgs/04_correlation_heatmap.png
+     Figure 5  → imgs/05_platform_combinations.png
+     Figure 6  → imgs/06_ordinal_distributions.png
+     Figure 7  → imgs/07_multiplayer_type_preference.png
+     Figure 8  → imgs/08_multiplayer_functionality.png
+     Figure 9  → imgs/09_multiplayer_complexity.png
+     Figure 10 → imgs/10_multiplayer_correlations.png
+     Figure 11 → imgs/11_pca_explanation.png
+     Figure 12 → imgs/12_pca_score_plot.png
+     Figure 13 → imgs/13_pca_biplot.png
+     Figure 14 → imgs/14_kmeans_elbow.png
+     Figure 15 → imgs/15_kmeans_clusters_pca.png
+     Figure 16 → imgs/16_dendrogram_annotated.png
+
+   %% ── Section D: Qualitative Comparison Tables ──────────
+   \section{Qualitative Comparison Tables}
+
+   Reproduce the two qualitative tables from the paper as full-page
+   landscape longtables:
+     - Table 1: Game models — structural and categorical coding
+     - Table 2: Game models — decision, learning, and narrative coding
+
+   %% ── Section E: Statistical Detail ─────────────────────
+   \section{Statistical Detail}
+
+   Include:
+     - Full Pearson correlation matrix (all 11 variables)
+     - PCA loadings for all 4 components (table format)
+     - K-Means cluster composition table
+       (cluster ID, n, % serious, top feature means)
+     - Ward linkage cut-height summary at 2, 4, and 8 clusters
+
+   \end{document}
+
+3. UPLOAD THE IMAGES:
+   Upload the entire `imgs/` folder to Overleaf so all 16 PNGs are
+   available at imgs/01_summary_statistics.png etc.
+
+4. UPLOAD THE EXCEL:
+   Upload "Precedent Game Review V5_coded.xlsx" so you can reference
+   the exact data when populating the longtable in Section A.
+
+5. COMPILE with pdflatex.
+
+---END PROMPT---
+
+
+================================================================================
+MANUAL STEPS (if not using a chatbot)
+================================================================================
+
+1. In your Overleaf project, click "New File" → name it supplementary.tex
+2. Copy the LaTeX structure above into it.
+3. Upload the imgs/ folder:  click "Upload" → select all 16 PNGs
+4. Upload the V5 Excel for reference (not compiled, just for your records)
+5. Fill in the longtable rows from the Excel data
+6. Compile — the supplementary PDF will be generated alongside main.pdf
+7. In your main paper, add a note:
+     "Supplementary material is available at [link/appendix]."
+
+To include the supplementary in the same compiled PDF as the main paper,
+add at the end of your main .tex file (before \end{document}):
+
+    \newpage
+    \appendix
+    \input{supplementary}
+
+Or to keep it as a separate PDF, compile supplementary.tex independently.
+
+================================================================================

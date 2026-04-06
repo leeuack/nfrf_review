@@ -1,0 +1,99 @@
+================================================================================
+CHANGELOG — 260405_Statistical_Analysis Cleanup
+Date: 2026-04-05
+================================================================================
+
+PURPOSE
+-------
+Cleaned the analysis workspace to contain only the artefacts referenced in
+the NFRF Gamification Review paper ("Rethinking Serious Games for Urban
+Systems").  The folder is now ready to push to a new GitHub branch.
+
+------------------------------------------------------------------------
+WHAT WAS REMOVED
+------------------------------------------------------------------------
+
+  Analysis subfolders (contained many extra plots & text readings not in paper):
+    - 01-initial_analysis/       (9 PNGs, 9 reading TXTs, 1 summary, 1 script)
+    - 02-multiplayer_analysis/   (4 PNGs, 4 reading TXTs, 1 summary, 1 script)
+    - 03-engine_scale_analysis/  (5 PNGs, 5 reading TXTs, 1 summary, 1 script)
+    - 04-within_serious_analysis/(2 PNGs, 2 reading TXTs, 1 summary, 1 script)
+    - 05-pca_clustering_analysis/(9 PNGs, 9 reading TXTs, 1 summary, 2 scripts)
+    - 06-final_synthesis/        (4 PNGs, 4 reading TXTs, 1 summary, 1 script)
+
+  Word / doc files:
+    - Serious_Game_Analysis_Phase1.docx
+    - Serious_Game_Analysis_Phase1_v2.docx
+    - Serious_Game_Analysis_Phase1_v3.docx
+    - Serious_Game_Analysis_Phase1_v4.docx
+    - outliers_v4.docx
+    - Quant_methods_results_kiarash.doc
+
+  Obsolete Python scripts:
+    - create_phase1_doc.py       (Word report generator, v1)
+    - create_phase1_doc_v4.py    (Word report generator, v4)
+    - create_v5_excel.py         (one-time V4→V5 data fixer, already applied)
+    - run_v5_analysis.py         (old 15-figure runner, replaced)
+
+  Other:
+    - 01-initial_analysis.zip    (backup archive)
+    - 260217_Statistical_Analysis.code-workspace
+
+------------------------------------------------------------------------
+WHAT WAS KEPT
+------------------------------------------------------------------------
+
+  Precedent Game Review V4_coded.xlsx   — original coded dataset (69 games)
+  Precedent Game Review V5_coded.xlsx   — cleaned / fixed coded dataset
+
+------------------------------------------------------------------------
+WHAT WAS CREATED
+------------------------------------------------------------------------
+
+  generate_paper_figures.py
+      Single consolidated script that generates all 16 figures used in
+      the paper.  Reads from V5 Excel, outputs to imgs/.
+      Colour palette changed from default matplotlib to a custom
+      publication-quality scheme (configurable in the COLORS dict at
+      the top of the file).
+
+  imgs/   (16 files, matching paper Figures 1–16):
+      01_summary_statistics.png          — Figure 1
+      02_complexity_comparison.png       — Figure 2
+      03_accessibility_analysis.png      — Figure 3
+      04_correlation_heatmap.png         — Figure 4
+      05_platform_combinations.png       — Figure 5
+      06_ordinal_distributions.png       — Figure 6
+      07_multiplayer_type_preference.png — Figure 7
+      08_multiplayer_functionality.png   — Figure 8
+      09_multiplayer_complexity.png      — Figure 9
+      10_multiplayer_correlations.png    — Figure 10
+      11_pca_explanation.png             — Figure 11
+      12_pca_score_plot.png              — Figure 12
+      13_pca_biplot.png                  — Figure 13
+      14_kmeans_elbow.png                — Figure 14
+      15_kmeans_clusters_pca.png         — Figure 15
+      16_dendrogram_annotated.png        — Figure 16
+
+  CHANGELOG.txt                — this file
+  OVERLEAF_SUPPLEMENTARY_GUIDE.txt — instructions for Overleaf supplementary
+
+------------------------------------------------------------------------
+COLOUR PALETTE CHANGE
+------------------------------------------------------------------------
+
+  Old (default matplotlib):
+    Serious      #E74C3C  (flat red)
+    Non-Serious  #3498DB  (flat blue)
+
+  New (publication-quality, configurable):
+    Serious      #D4553A  (warm coral-red)
+    Non-Serious  #2D6A8E  (deep ocean blue)
+    Clusters     #2A9D8F / #E9C46A / #264653 / #6C5B7B
+    Arrows       #264653  (dark charcoal-teal)
+    Heatmap      RdBu_r diverging
+
+  To change colours, edit the COLORS dictionary at the top of
+  generate_paper_figures.py and re-run.
+
+================================================================================
